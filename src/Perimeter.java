@@ -8,14 +8,14 @@ public class Perimeter {
 
             Scanner scanner = new Scanner(System.in);
 
-            // Input
+
             System.out.print("Enter the perimeter: ");
             double perimeter = scanner.nextDouble();
 
-            // Calculate side
+
             double side = perimeter / 4;
 
-            // Output
+
             System.out.println("The length of the side is " + side
                     + " whose perimeter is " + perimeter);
 
